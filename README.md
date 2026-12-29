@@ -1,1 +1,43 @@
-# marketplace-laravel
+![MarketplaceKu banner](docs/banner.png)
+
+# MarketplaceKu
+
+A web-based marketplace application built with Laravel, featuring admin, seller, and customer roles.
+
+## Features
+- **Authentication:** login and registration with 3 roles
+- **Admin:** dashboard, category management, and reports (PDF export)
+- **Seller:** dashboard and product management with images
+- **Customer:** shop, cart, checkout, payment, and order history
+
+## Tech Stack
+| Part | Technology |
+|---|---|
+| Backend | PHP 8.2+, Laravel 12 |
+| Frontend | Blade, Bootstrap 5 |
+| Database | MySQL |
+| Auth | Laravel Breeze |
+| PDF | laravel-dompdf |
+
+## Screenshots
+![Home page](docs/home.png)
+
+## Project Structure
+```
+app/         Controllers and models
+database/    Migrations and seeders
+public/      Public assets
+resources/   Blade views
+routes/      Application routes
+```
+
+## Getting Started
+```bash
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan storage:link
+php artisan serve
+```
+Set up your database connection in the `.env` file before running `migrate`.
