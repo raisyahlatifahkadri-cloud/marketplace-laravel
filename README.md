@@ -18,6 +18,8 @@ A web-based marketplace application built with Laravel, featuring admin, seller,
 | Auth | Laravel Breeze |
 | PDF | laravel-dompdf |
 
+## screenshoot 
+<img width="1886" height="1031" alt="Screenshot 2026-12-29 221920" src="https://github.com/user-attachments/assets/25123cbe-d4a5-4813-bb58-776696841409" />
 
 
 ## Project Structure
