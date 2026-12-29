@@ -42,3 +42,22 @@ php artisan storage:link
 php artisan serve
 ```
 Set up your database connection in the `.env` file before running `migrate`.
+## Demo Accounts
+For local testing only. Run `php artisan tinker`, then paste:
+
+```php
+foreach (['admin','seller','customer'] as $r) {
+    \App\Models\User::updateOrCreate(
+        ['email' => "$r@demo.test"],
+        ['name' => ucfirst($r), 'password' => \Illuminate\Support\Facades\Hash::make('password123')]
+    )->forceFill(['role' => $r])->save();
+}
+```
+
+| Role | Email | Password |
+|---|---|---|
+| Admin | admin@demo.test | password123 |
+| Seller | seller@demo.test | password123 |
+| Customer | customer@demo.test | password123 |
+
+
