@@ -43,21 +43,21 @@ php artisan serve
 ```
 Set up your database connection in the `.env` file before running `migrate`.
 ## Demo Accounts
-For local testing only. Run `php artisan tinker`, then paste:
+
+For local testing only. Run `php artisan tinker`, then paste (skip this if the accounts already exist):
 
 ```php
 foreach (['admin','seller','customer'] as $r) {
     \App\Models\User::updateOrCreate(
-        ['email' => "$r@demo.test"],
-        ['name' => ucfirst($r), 'password' => \Illuminate\Support\Facades\Hash::make('password123')]
+        ['email' => "$r@gmail.com"],
+        ['name' => ucfirst($r), 'password' => \Illuminate\Support\Facades\Hash::make($r.'123')]
     )->forceFill(['role' => $r])->save();
 }
 ```
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | admin@demo.test | password123 |
-| Seller | seller@demo.test | password123 |
-| Customer | customer@demo.test | password123 |
-
+| Admin | admin@gmail.com | admin123 |
+| Seller | seller@gmail.com | seller123 |
+| Customer | customer@gmail.com | customer123 |
 
