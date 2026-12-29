@@ -1,4 +1,3 @@
-![MarketplaceKu banner](docs/banner.png)
 
 # MarketplaceKu
 
@@ -19,8 +18,7 @@ A web-based marketplace application built with Laravel, featuring admin, seller,
 | Auth | Laravel Breeze |
 | PDF | laravel-dompdf |
 
-## Screenshots
-![Home page](docs/home.png)
+
 
 ## Project Structure
 ```
